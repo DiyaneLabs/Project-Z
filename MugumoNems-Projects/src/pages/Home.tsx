@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { CalendarDays, Award, Users } from "lucide-react";
-import brandingStudioImage from "../assets/images/contact_branding_studio.png";
+import brandingStudioImage from "../assets/images/contact_branding_studios_2.jpeg";
 import slide1Image from "../assets/images/slide1_bg.png";
 import slide2Image from "../assets/images/slide2_bg.png";
 import slide3Image from "../assets/images/slide3_bg.png";
